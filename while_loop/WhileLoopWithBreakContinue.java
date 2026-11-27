@@ -37,7 +37,7 @@ public class WhileLoopWithBreakContinue {
 
         while (i <= 100) {
             System.out.println(n * i);
-            if(i == 30)
+            if(n * i == 30)
                 break;
 
             i++;
@@ -51,10 +51,10 @@ public class WhileLoopWithBreakContinue {
         while(i <= 50) {
             if(i % 2 == 0)
                 System.out.println(i);
-            i++;
 
             if(i == 20)
                 break;
+            i++;
         }
     }
 
@@ -67,7 +67,7 @@ public class WhileLoopWithBreakContinue {
         while(i <= 10) {
             System.out.println(n+ " * "+i+" = "+n * i);
 
-            if(n * i >= 35)
+            if(n * i > 35)
                 break;
 
             i++;
